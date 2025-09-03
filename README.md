@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou o Fabiano  
 
-💻 **Ajudante de Fullstack no Senac Rio**  
+💻 **Estudante de Fullstack no Senac Rio**  
 🌱 Sempre aprendendo e evoluindo no mundo da programação  
 ⚡ Apaixonado por tecnologia e inovação  
 
